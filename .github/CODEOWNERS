@@ -1,0 +1,13 @@
+# Relecteurs automatiques : toute PR touchant ces chemins demande leur revue.
+# Chaque entité listée doit exister sur GitHub, sinon la règle est ignorée
+# silencieusement par GitHub (aucune erreur n'est remontée).
+
+# Par défaut : toute l'équipe
+*                @dev-team-crous/dev-team
+
+# Appels API et couche services
+# TODO: restreindre à l'équipe backend une fois les rôles répartis
+/src/services/   @dev-team-crous/dev-team
+
+# CI, templates et configuration du dépôt : réservés aux admins
+/.github/        @Mouha78-svg
